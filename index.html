@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fff8f6" />
+  <title>29feb.closet · Lịch Điểm Danh Ca Live</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-row">
+        <div class="brand-mark">29</div>
+        <div class="brand-text">
+          <h1>Lịch Ca Live · 29feb.closet</h1>
+          <p class="subtitle">Chọn tên và chạm 1 lần để nhận ca trực của bạn</p>
+        </div>
+        <button id="btnSettings" class="icon-btn hidden" type="button" title="Cài đặt đồng bộ" aria-label="Cài đặt đồng bộ">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+      </div>
+
+      <section class="identity-card" aria-label="Chọn tên mẫu live">
+        <label class="identity-label" for="modelSelect">Tên của bạn</label>
+        <div class="identity-controls">
+          <select id="modelSelect" class="model-select">
+            <option value="">-- Chọn tên trong danh sách 10 mẫu --</option>
+          </select>
+          <button id="btnRefresh" class="refresh-btn" type="button">Làm mới</button>
+        </div>
+        <div class="sync-status-row">
+          <span id="syncDot" class="sync-dot"></span>
+          <span id="syncText" class="sync-text">Đang tải lịch ca...</span>
+        </div>
+      </section>
+
+      <section class="stats-grid" aria-label="Tổng quan lịch ca">
+        <div class="stat-card stat-amber">
+          <span class="stat-num" id="statUnassigned">0</span>
+          <span class="stat-label">Chờ điền tên</span>
+        </div>
+        <div class="stat-card stat-emerald">
+          <span class="stat-num" id="statAssigned">0</span>
+          <span class="stat-label">Đã gán mẫu</span>
+        </div>
+        <div class="stat-card stat-rose">
+          <span class="stat-num" id="statMine">0</span>
+          <span class="stat-label">Ca của tôi</span>
+        </div>
+      </section>
+
+      <nav class="filter-bar" aria-label="Bộ lọc ca live">
+        <div class="chip-row" id="statusFilterRow">
+          <button class="chip active" data-filter="all" type="button">Tất cả</button>
+          <button class="chip" data-filter="unassigned" type="button">Chờ điền tên</button>
+          <button class="chip" data-filter="mine" type="button">Ca của tôi</button>
+          <button class="chip" data-filter="shopee" type="button">Shopee</button>
+          <button class="chip" data-filter="tiktok" type="button">TikTok</button>
+        </div>
+        <select id="dateFilter" class="date-select" aria-label="Lọc theo ngày">
+          <option value="all">Tất cả các ngày</option>
+        </select>
+      </nav>
+    </header>
+
+    <main id="shiftContainer" class="shift-container" aria-live="polite">
+      <div class="empty-state">Đang tải danh sách ca live...</div>
+    </main>
+
+    <footer class="app-footer">
+      <p>Lịch điểm danh nội bộ đội livestream 29feb.closet · Chỉ hiển thị khung giờ &amp; tên mẫu trực ca.</p>
+    </footer>
+  </div>
+
+  <!-- Modal xác nhận ghép ca hoặc ghi chú -->
+  <div id="claimModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <h2 id="modalTitle">Xác nhận nhận ca</h2>
+      <p id="modalDesc" class="modal-desc"></p>
+      <div id="coHostOptions" class="cohost-box hidden">
+        <label class="radio-row">
+          <input type="radio" name="claimMode" value="cohost" checked />
+          <span>Ghép ca đôi (giữ cả mẫu trước + thêm tên mình)</span>
+        </label>
+        <label class="radio-row">
+          <input type="radio" name="claimMode" value="replace" />
+          <span>Đổi người trực (thay thế bằng tên mình)</span>
+        </label>
+      </div>
+      <label class="field-label" for="claimNoteInput">Ghi chú ca trực (tùy chọn)</label>
+      <input id="claimNoteInput" class="text-input" type="text" maxlength="160" placeholder="Ví dụ: Đứng ca cùng Hân, vào sớm 10 phút..." />
+      <div class="modal-actions">
+        <button id="btnModalCancel" class="btn-secondary" type="button">Đóng</button>
+        <button id="btnModalConfirm" class="btn-primary" type="button">Xác nhận nhận ca</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal cài đặt liên kết Apps Script -->
+  <div id="settingsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-sheet">
+      <h2 id="settingsTitle">Cài đặt đồng bộ thời gian thực</h2>
+      <p class="modal-desc">Dán liên kết Web App (/exec) từ Google Apps Script để cả 10 mẫu chấm ca trực tiếp chung 1 bảng.</p>
+      <label class="field-label" for="gasUrlInput">Liên kết Google Apps Script (/exec)</label>
+      <input id="gasUrlInput" class="text-input" type="url" placeholder="https://script.google.com/macros/s/.../exec" />
+      <div class="modal-actions">
+        <button id="btnExportLocal" class="btn-secondary" type="button">Tải JSON lịch</button>
+        <button id="btnSettingsClose" class="btn-secondary" type="button">Đóng</button>
+        <button id="btnSettingsSave" class="btn-primary" type="button">Lưu &amp; kết nối</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
