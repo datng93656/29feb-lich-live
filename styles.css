@@ -635,7 +635,8 @@ html[data-theme="dark"] .orb-4 {
 
 .chip-row {
   display: flex;
-  gap: 4px;
+  gap: 2px;
+  justify-content: space-between;
   overflow-x: auto;
   scrollbar-width: none;
 }
@@ -646,17 +647,28 @@ html[data-theme="dark"] .orb-4 {
 
 .chip {
   flex-shrink: 0;
-  height: 36px;
-  padding: 0 14px;
+  height: 34px;
+  padding: 0 10px;
   border-radius: 999px;
   border: none;
   background: transparent;
   color: var(--ink-muted);
   font-family: inherit;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
   cursor: pointer;
   transition: transform 0.22s var(--spring), background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (min-width: 440px) {
+  .chip-row {
+    gap: 4px;
+  }
+  .chip {
+    height: 36px;
+    padding: 0 14px;
+    font-size: 13px;
+  }
 }
 
 .chip:active {
