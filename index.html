@@ -3,9 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" id="metaThemeColor" content="#f5f2f9" />
+  <meta name="theme-color" id="metaThemeColor" content="#eef2ff" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="icon" type="image/png" href="logo-29feb.png" />
+  <link rel="apple-touch-icon" href="logo-29feb.png" />
   <title>29feb.closet · Lịch Điểm Danh Ca Live</title>
   <script>
     (() => {
@@ -21,22 +23,23 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261207b" />
+  <link rel="stylesheet" href="styles.css?v=20261207v2" />
 </head>
 <body>
   <!-- Inline SVG Optical Refraction Filter (Apple iOS 26 Liquid Glass) -->
   <svg class="glass-svg-defs" aria-hidden="true" focusable="false">
     <defs>
       <filter id="liquid-glass-refract" color-interpolation-filters="sRGB" x="-8%" y="-8%" width="116%" height="116%">
-        <feTurbulence type="fractalNoise" baseFrequency="0.016 0.016" numOctaves="2" seed="7" result="noise" />
-        <feGaussianBlur in="noise" stdDeviation="2.2" result="smoothNoise" />
-        <feDisplacementMap in="SourceGraphic" in2="smoothNoise" scale="6" xChannelSelector="R" yChannelSelector="G" />
+        <feTurbulence type="fractalNoise" baseFrequency="0.014 0.014" numOctaves="2" seed="7" result="noise" />
+        <feGaussianBlur in="noise" stdDeviation="2" result="smoothNoise" />
+        <feDisplacementMap in="SourceGraphic" in2="smoothNoise" scale="7" xChannelSelector="R" yChannelSelector="G" />
       </filter>
     </defs>
   </svg>
 
-  <!-- Soft Multi-Orb Luminous Aurora Mesh -->
+  <!-- Vivid Flowing iOS 26 Aurora & Silk Wallpaper behind all glass layers -->
   <div class="aurora-bg" aria-hidden="true">
+    <span class="aurora-ribbon"></span>
     <span class="aurora-orb orb-1"></span>
     <span class="aurora-orb orb-2"></span>
     <span class="aurora-orb orb-3"></span>
@@ -47,7 +50,6 @@
     <!-- Floating iOS Dynamic Island Live Sync Capsule -->
     <div class="island-dock">
       <div class="island-capsule glass-surface" role="status" aria-live="polite">
-        <span class="glass-refract" aria-hidden="true"></span>
         <span class="glass-rim" aria-hidden="true"></span>
         <span id="syncDot" class="sync-dot"></span>
         <span id="syncText" class="sync-text">Đang tải lịch ca trực tiếp...</span>
@@ -62,9 +64,9 @@
 
     <header class="topbar">
       <div class="brand-row">
-        <div class="brand-mark glass-surface">
+        <div class="brand-logo-frame glass-surface">
           <span class="glass-rim" aria-hidden="true"></span>
-          <span>29</span>
+          <img src="logo-29feb.png" alt="29feb.closet" class="brand-logo-img" />
         </div>
         <div class="brand-text">
           <h1>Lịch Ca Live · 29feb.closet</h1>
@@ -97,7 +99,10 @@
               <option value="">-- Chọn tên trong danh sách 10 mẫu --</option>
             </select>
           </div>
-          <button id="btnRefresh" class="refresh-btn" type="button">Làm mới</button>
+          <button id="btnRefresh" class="refresh-btn glass-surface" type="button">
+            <span class="glass-rim" aria-hidden="true"></span>
+            <span>Làm mới</span>
+          </button>
         </div>
         <div class="mistake-tip" role="note">
           <span class="tip-badge" aria-hidden="true">💡</span>
@@ -158,7 +163,7 @@
     </footer>
   </div>
 
-  <!-- iOS 26 Liquid Glass Bottom-Sheet Modal: Nhận ca / Đổi người / Ghép đôi / Ghi chú / Hủy nhầm tên -->
+  <!-- iOS 26 Liquid Glass Bottom-Sheet Modal -->
   <div id="claimModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-sheet glass-surface">
       <span class="glass-sheen" aria-hidden="true"></span>
@@ -218,6 +223,6 @@
 
   <div id="toast" class="toast hidden" role="status"></div>
 
-  <script src="app.js?v=20261207b"></script>
+  <script src="app.js?v=20261207v2"></script>
 </body>
 </html>

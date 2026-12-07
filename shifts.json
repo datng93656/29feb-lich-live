@@ -5,1465 +5,1465 @@
   "models": [
     {
       "name": "Hồ Ngọc Hân",
-      "id": 78,
+      "shortName": "Ngọc Hân",
       "displayName": "Hồ Ngọc Hân",
-      "shortName": "Ngọc Hân"
+      "id": 78
     },
     {
       "name": "Lê Thị Liên",
-      "id": 79,
+      "shortName": "Thị Liên",
       "displayName": "Lê Thị Liên (Hải Liên)",
-      "shortName": "Thị Liên"
+      "id": 79
     },
     {
       "name": "Nguyễn Minh Hằng",
-      "id": 93,
+      "shortName": "Minh Hằng",
       "displayName": "Nguyễn Minh Hằng",
-      "shortName": "Minh Hằng"
+      "id": 93
     },
     {
       "name": "Nguyễn Quỳnh Chi",
-      "id": 41,
+      "shortName": "Quỳnh Chi",
       "displayName": "Nguyễn Quỳnh Chi",
-      "shortName": "Quỳnh Chi"
+      "id": 41
     },
     {
       "name": "Nguyễn Thị Cẩm Tú",
-      "id": 73,
+      "shortName": "Cẩm Tú",
       "displayName": "Nguyễn Thị Cẩm Tú",
-      "shortName": "Cẩm Tú"
+      "id": 73
     },
     {
       "name": "Nguyễn Thị Ngọc Ánh",
-      "id": 81,
+      "shortName": "Ngọc Ánh",
       "displayName": "Nguyễn Thị Ngọc Ánh",
-      "shortName": "Ngọc Ánh"
+      "id": 81
     },
     {
       "name": "Nguyễn Thị Quỳnh",
-      "id": 74,
+      "shortName": "Thị Quỳnh",
       "displayName": "Nguyễn Thị Quỳnh",
-      "shortName": "Thị Quỳnh"
+      "id": 74
     },
     {
       "name": "Phạm Thu Trang",
-      "id": 83,
+      "shortName": "Thu Trang",
       "displayName": "Phạm Thu Trang",
-      "shortName": "Thu Trang"
+      "id": 83
     },
     {
       "name": "Đàm Hải Yến",
-      "id": 77,
+      "shortName": "Hải Yến",
       "displayName": "Đàm Hải Yến",
-      "shortName": "Hải Yến"
+      "id": 77
     },
     {
       "name": "Đặng Thuỳ Trang",
-      "id": 49,
+      "shortName": "Thuỳ Trang",
       "displayName": "Đặng Thuỳ Trang",
-      "shortName": "Thuỳ Trang"
+      "id": 49
     }
   ],
   "shifts": [
     {
-      "assignedModels": [],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "unassigned",
-      "dkvSessionId": 1612,
-      "endTime": "14:43",
       "shopeeSessionId": 45103069,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-07",
-      "shiftKey": "shopee_2026-12-07_1243",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca trưa",
-      "startTime": "12:43",
-      "platform": "Shopee",
-      "source": "shopee_live+dkv"
-    },
-    {
-      "assignedModels": [],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
       "status": "unassigned",
-      "dkvSessionId": 1613,
-      "endTime": "12:24",
-      "shopeeSessionId": 45097324,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-07",
-      "shiftKey": "shopee_2026-12-07_1024",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "10:24",
-      "platform": "Shopee",
-      "source": "shopee_live+dkv"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Lê Thị Liên",
-          "id": 79
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
       "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1614,
-      "endTime": "10:07",
-      "shopeeSessionId": 45088278,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-07",
-      "shiftKey": "shopee_2026-12-07_0807",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "08:07",
-      "platform": "Shopee",
-      "source": "shopee_live+dkv"
-    },
-    {
-      "assignedModels": [],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "unassigned",
-      "dkvSessionId": 1615,
-      "endTime": "23:53",
-      "shopeeSessionId": 45073597,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-06",
-      "shiftKey": "shopee_2026-12-06_2152",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "21:52",
-      "platform": "Shopee",
-      "source": "shopee_live+dkv"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1616,
-      "endTime": "21:40",
-      "shopeeSessionId": 45068521,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-06",
-      "shiftKey": "shopee_2026-12-06_1940",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "19:40",
-      "platform": "Shopee",
-      "source": "shopee_live+dkv"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Quỳnh",
-          "id": 74
-        }
-      ],
-      "isLive": false,
-      "durationMin": 121,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1603,
-      "endTime": "19:33",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-12-06",
-      "shiftKey": "tiktok_2026-12-06_1732",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca chiều",
-      "startTime": "17:32",
-      "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1617,
-      "endTime": "19:27",
-      "shopeeSessionId": 45063983,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-06",
-      "shiftKey": "shopee_2026-12-06_1726",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca chiều",
-      "startTime": "17:26",
-      "platform": "Shopee",
-      "source": "shopee_live+dkv"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Hồ Ngọc Hân",
-          "id": 78
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1618,
-      "endTime": "14:44",
-      "shopeeSessionId": 45053042,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-06",
-      "shiftKey": "shopee_2026-12-06_1244",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca trưa",
-      "startTime": "12:44",
-      "platform": "Shopee",
-      "source": "shopee_live+dkv"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Cẩm Tú",
-          "id": 73
-        }
-      ],
-      "isLive": false,
-      "durationMin": 52,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1604,
-      "endTime": "12:48",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-12-06",
-      "shiftKey": "tiktok_2026-12-06_1156",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca trưa",
-      "startTime": "11:56",
-      "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Cẩm Tú",
-          "id": 73
-        }
-      ],
-      "isLive": false,
-      "durationMin": 70,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1605,
-      "endTime": "11:53",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-12-06",
-      "shiftKey": "tiktok_2026-12-06_1043",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "10:43",
-      "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Lê Thị Liên",
-          "id": 79
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1619,
-      "endTime": "12:21",
-      "shopeeSessionId": 45047607,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-06",
-      "shiftKey": "shopee_2026-12-06_1020",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "10:20",
-      "platform": "Shopee",
-      "source": "shopee_live+dkv"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Lê Thị Liên",
-          "id": 79
-        }
-      ],
-      "isLive": false,
-      "durationMin": 117,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1620,
-      "endTime": "21:34",
-      "shopeeSessionId": 45020919,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-05",
-      "shiftKey": "shopee_2026-12-05_1938",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "19:38",
-      "platform": "Shopee",
-      "source": "shopee_live+dkv"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Hồ Ngọc Hân",
-          "id": 78
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1621,
-      "endTime": "19:31",
-      "shopeeSessionId": 45015514,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-05",
-      "shiftKey": "shopee_2026-12-05_1731",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca chiều",
-      "startTime": "17:31",
-      "platform": "Shopee",
-      "source": "shopee_live+dkv"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Quỳnh",
-          "id": 74
-        }
-      ],
-      "isLive": false,
-      "durationMin": 121,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1606,
-      "endTime": "19:29",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-12-05",
-      "shiftKey": "tiktok_2026-12-05_1728",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca chiều",
-      "startTime": "17:28",
-      "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1622,
-      "endTime": "14:41",
-      "shopeeSessionId": 45003194,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-05",
-      "shiftKey": "shopee_2026-12-05_1241",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca trưa",
-      "startTime": "12:41",
-      "platform": "Shopee",
-      "source": "shopee_live+dkv"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Cẩm Tú",
-          "id": 73
-        }
-      ],
-      "isLive": false,
-      "durationMin": 121,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1607,
-      "endTime": "12:38",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-12-05",
-      "shiftKey": "tiktok_2026-12-05_1037",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "10:37",
-      "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1623,
-      "endTime": "12:32",
-      "shopeeSessionId": 44997355,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-05",
-      "shiftKey": "shopee_2026-12-05_1032",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "10:32",
-      "platform": "Shopee",
-      "source": "shopee_live+dkv"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Lê Thị Liên",
-          "id": 79
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1624,
-      "endTime": "10:04",
-      "shopeeSessionId": 44988319,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-05",
-      "shiftKey": "shopee_2026-12-05_0804",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "08:04",
-      "platform": "Shopee",
-      "source": "shopee_live+dkv"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Đặng Thuỳ Trang",
-          "id": 49
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1608,
-      "endTime": "21:48",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-12-04",
-      "shiftKey": "tiktok_2026-12-04_1948",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "19:48",
-      "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1601,
-      "endTime": "21:39",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-04",
-      "shiftKey": "shopee_2026-12-04_1939",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "19:39",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1602,
-      "endTime": "19:30",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-04",
-      "shiftKey": "shopee_2026-12-04_1730",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca chiều",
-      "startTime": "17:30",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Hồ Ngọc Hân",
-          "id": 78
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1593,
       "endTime": "14:43",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-04",
-      "shiftKey": "shopee_2026-12-04_1243",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca trưa",
+      "dkvSessionId": 1612,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-07_1243",
       "startTime": "12:43",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Cẩm Tú",
-          "id": 73
-        }
-      ],
-      "isLive": false,
-      "durationMin": 121,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1611,
-      "endTime": "12:41",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-12-04",
-      "shiftKey": "tiktok_2026-12-04_1040",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "10:40",
-      "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1594,
-      "endTime": "12:27",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-04",
-      "shiftKey": "shopee_2026-12-04_1027",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "10:27",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1595,
-      "endTime": "09:58",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-04",
-      "shiftKey": "shopee_2026-12-04_0758",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "07:58",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Lê Thị Liên",
-          "id": 79
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1596,
-      "endTime": "21:37",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-03",
-      "shiftKey": "shopee_2026-12-03_1937",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "19:37",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Quỳnh",
-          "id": 74
-        }
-      ],
-      "isLive": false,
-      "durationMin": 122,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1591,
-      "endTime": "19:29",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-12-03",
-      "shiftKey": "tiktok_2026-12-03_1727",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca chiều",
-      "startTime": "17:27",
-      "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1597,
-      "endTime": "18:58",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-03",
-      "shiftKey": "shopee_2026-12-03_1658",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca chiều",
-      "startTime": "16:58",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Hồ Ngọc Hân",
-          "id": 78
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1598,
-      "endTime": "14:47",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-03",
-      "shiftKey": "shopee_2026-12-03_1247",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "assignedModels": [],
       "slotLabel": "Ca trưa",
-      "startTime": "12:47",
-      "platform": "Shopee",
-      "source": "dkv_sync"
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-07",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "shopee_live+dkv"
     },
     {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Cẩm Tú",
-          "id": 73
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
+      "shopeeSessionId": 45097324,
+      "status": "unassigned",
       "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1592,
-      "endTime": "12:46",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-12-03",
-      "shiftKey": "tiktok_2026-12-03_1046",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "endTime": "12:24",
+      "dkvSessionId": 1613,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-07_1024",
+      "startTime": "10:24",
+      "assignedModels": [],
       "slotLabel": "Ca sáng",
-      "startTime": "10:46",
-      "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
-      "durationMin": 122,
-      "note": "",
       "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1599,
-      "endTime": "12:28",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-03",
-      "shiftKey": "shopee_2026-12-03_1027",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "10:27",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Lê Thị Liên",
-          "id": 79
-        }
-      ],
-      "isLive": false,
       "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1600,
-      "endTime": "10:05",
-      "shopeeSessionId": null,
+      "isLive": false,
       "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-03",
-      "shiftKey": "shopee_2026-12-03_0805",
+      "date": "2026-12-07",
       "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "08:05",
+      "source": "shopee_live+dkv"
+    },
+    {
+      "shopeeSessionId": 45088278,
+      "status": "assigned",
+      "note": "",
+      "endTime": "10:07",
+      "dkvSessionId": 1614,
       "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Minh Hằng",
-          "id": 93
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1585,
-      "endTime": "23:59",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-02",
-      "shiftKey": "shopee_2026-12-02_2159",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "21:59",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1586,
-      "endTime": "21:39",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-02",
-      "shiftKey": "shopee_2026-12-02_1939",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "19:39",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1587,
-      "endTime": "19:39",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-02",
-      "shiftKey": "shopee_2026-12-02_1739",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca chiều",
-      "startTime": "17:39",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Hồ Ngọc Hân",
-          "id": 78
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1588,
-      "endTime": "14:58",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-02",
-      "shiftKey": "shopee_2026-12-02_1258",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca trưa",
-      "startTime": "12:58",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Lê Thị Liên",
-          "id": 79
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1589,
-      "endTime": "12:23",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-02",
-      "shiftKey": "shopee_2026-12-02_1023",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "10:23",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Quỳnh",
-          "id": 74
-        }
-      ],
-      "isLive": false,
-      "durationMin": 121,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1576,
-      "endTime": "12:21",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-12-02",
-      "shiftKey": "tiktok_2026-12-02_1020",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "10:20",
-      "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Lê Thị Liên",
-          "id": 79
-        }
-      ],
-      "isLive": false,
-      "durationMin": 121,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1590,
-      "endTime": "10:08",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-02",
-      "shiftKey": "shopee_2026-12-02_0807",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
+      "shiftKey": "shopee_2026-12-07_0807",
       "startTime": "08:07",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Minh Hằng",
-          "id": 93
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1569,
-      "endTime": "23:55",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-01",
-      "shiftKey": "shopee_2026-12-01_2155",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "21:55",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Đặng Thuỳ Trang",
-          "id": 49
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1577,
-      "endTime": "21:44",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-12-01",
-      "shiftKey": "tiktok_2026-12-01_1944",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "19:44",
-      "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
       "assignedModels": [
         {
           "name": "Lê Thị Liên",
           "id": 79
         }
       ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1570,
-      "endTime": "21:34",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-01",
-      "shiftKey": "shopee_2026-12-01_1934",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "19:34",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Đàm Hải Yến",
-          "id": 77
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1571,
-      "endTime": "19:19",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-01",
-      "shiftKey": "shopee_2026-12-01_1719",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca chiều",
-      "startTime": "17:19",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Đàm Hải Yến",
-          "id": 77
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1558,
-      "endTime": "17:02",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-01",
-      "shiftKey": "shopee_2026-12-01_1502",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca chiều",
-      "startTime": "15:02",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1559,
-      "endTime": "14:40",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-01",
-      "shiftKey": "shopee_2026-12-01_1240",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca trưa",
-      "startTime": "12:40",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Lê Thị Liên",
-          "id": 79
-        }
-      ],
-      "isLive": false,
-      "durationMin": 122,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1560,
-      "endTime": "12:20",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-01",
-      "shiftKey": "shopee_2026-12-01_1018",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
       "slotLabel": "Ca sáng",
-      "startTime": "10:18",
-      "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Cẩm Tú",
-          "id": 73
-        }
-      ],
-      "isLive": false,
-      "durationMin": 125,
-      "note": "",
       "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1580,
-      "endTime": "12:18",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-12-01",
-      "shiftKey": "tiktok_2026-12-01_1013",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "10:13",
-      "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
       "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1561,
-      "endTime": "10:00",
-      "shopeeSessionId": null,
+      "isLive": false,
       "title": "Săn sale áo xinh ❤️",
-      "date": "2026-12-01",
-      "shiftKey": "shopee_2026-12-01_0800",
+      "date": "2026-12-07",
       "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "08:00",
-      "platform": "Shopee",
-      "source": "dkv_sync"
+      "source": "shopee_live+dkv"
     },
     {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Minh Hằng",
-          "id": 93
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
+      "shopeeSessionId": 45073597,
+      "status": "unassigned",
       "note": "",
+      "endTime": "23:53",
+      "dkvSessionId": 1615,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-06_2152",
+      "startTime": "21:52",
+      "assignedModels": [],
+      "slotLabel": "Ca tối",
       "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1562,
-      "endTime": "00:02",
-      "shopeeSessionId": null,
+      "durationMin": 120,
+      "isLive": false,
       "title": "Săn sale áo xinh ❤️",
-      "date": "2026-11-30",
-      "shiftKey": "shopee_2026-11-30_2202",
+      "date": "2026-12-06",
       "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "22:02",
-      "platform": "Shopee",
-      "source": "dkv_sync"
+      "source": "shopee_live+dkv"
     },
     {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Cẩm Tú",
-          "id": 73
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
+      "shopeeSessionId": 45068521,
       "status": "assigned",
-      "dkvSessionId": 1581,
-      "endTime": "23:54",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-11-30",
-      "shiftKey": "tiktok_2026-11-30_2154",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "21:54",
-      "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Đặng Thuỳ Trang",
-          "id": 49
-        }
-      ],
-      "isLive": false,
-      "durationMin": 125,
       "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1582,
-      "endTime": "21:46",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-11-30",
-      "shiftKey": "tiktok_2026-11-30_1941",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "19:41",
-      "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
-      "assignedModels": [
-        {
-          "name": "Nguyễn Thị Ngọc Ánh",
-          "id": 81
-        }
-      ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1563,
       "endTime": "21:40",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-11-30",
-      "shiftKey": "shopee_2026-11-30_1940",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca tối",
-      "startTime": "19:40",
+      "dkvSessionId": 1616,
       "platform": "Shopee",
-      "source": "dkv_sync"
-    },
-    {
+      "shiftKey": "shopee_2026-12-06_1940",
+      "startTime": "19:40",
       "assignedModels": [
         {
-          "name": "Phạm Thu Trang",
-          "id": 83
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
         }
       ],
-      "isLive": false,
-      "durationMin": 130,
-      "note": "",
+      "slotLabel": "Ca tối",
       "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1564,
-      "endTime": "19:38",
-      "shopeeSessionId": null,
+      "durationMin": 120,
+      "isLive": false,
       "title": "Săn sale áo xinh ❤️",
-      "date": "2026-11-30",
-      "shiftKey": "shopee_2026-11-30_1729",
+      "date": "2026-12-06",
       "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca chiều",
-      "startTime": "17:29",
-      "platform": "Shopee",
-      "source": "dkv_sync"
+      "source": "shopee_live+dkv"
     },
     {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "19:33",
+      "dkvSessionId": 1603,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-12-06_1732",
+      "startTime": "17:32",
       "assignedModels": [
         {
           "name": "Nguyễn Thị Quỳnh",
           "id": 74
         }
       ],
-      "isLive": false,
-      "durationMin": 122,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1583,
-      "endTime": "19:27",
-      "shopeeSessionId": null,
-      "title": "Phiên TikTok Live",
-      "date": "2026-11-30",
-      "shiftKey": "tiktok_2026-11-30_1725",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
       "slotLabel": "Ca chiều",
-      "startTime": "17:25",
-      "platform": "TikTok",
+      "dkvMergeGroupId": null,
+      "durationMin": 121,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
+      "date": "2026-12-06",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
       "source": "dkv_sync"
     },
     {
+      "shopeeSessionId": 45063983,
+      "status": "assigned",
+      "note": "",
+      "endTime": "19:27",
+      "dkvSessionId": 1617,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-06_1726",
+      "startTime": "17:26",
       "assignedModels": [
         {
-          "name": "Phạm Thu Trang",
-          "id": 83
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
         }
       ],
-      "isLive": false,
-      "durationMin": 110,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1565,
-      "endTime": "17:28",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-11-30",
-      "shiftKey": "shopee_2026-11-30_1538",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
       "slotLabel": "Ca chiều",
-      "startTime": "15:38",
-      "platform": "Shopee",
-      "source": "dkv_sync"
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-06",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "shopee_live+dkv"
     },
     {
+      "shopeeSessionId": 45053042,
+      "status": "assigned",
+      "note": "",
+      "endTime": "14:44",
+      "dkvSessionId": 1618,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-06_1244",
+      "startTime": "12:44",
       "assignedModels": [
         {
           "name": "Hồ Ngọc Hân",
           "id": 78
         }
       ],
-      "isLive": false,
-      "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1566,
-      "endTime": "14:45",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
-      "date": "2026-11-30",
-      "shiftKey": "shopee_2026-11-30_1245",
-      "updatedAt": "2026-12-07T15:00:49+07:00",
       "slotLabel": "Ca trưa",
-      "startTime": "12:45",
-      "platform": "Shopee",
-      "source": "dkv_sync"
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-06",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "shopee_live+dkv"
     },
     {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "12:48",
+      "dkvSessionId": 1604,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-12-06_1156",
+      "startTime": "11:56",
       "assignedModels": [
         {
           "name": "Nguyễn Thị Cẩm Tú",
           "id": 73
         }
       ],
-      "isLive": false,
-      "durationMin": 123,
-      "note": "",
+      "slotLabel": "Ca trưa",
       "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1584,
-      "endTime": "12:42",
+      "durationMin": 52,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
+      "date": "2026-12-06",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
       "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "11:53",
+      "dkvSessionId": 1605,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-12-06_1043",
+      "startTime": "10:43",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Cẩm Tú",
+          "id": 73
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 70,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
+      "date": "2026-12-06",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": 45047607,
+      "status": "assigned",
+      "note": "",
+      "endTime": "12:21",
+      "dkvSessionId": 1619,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-06_1020",
+      "startTime": "10:20",
+      "assignedModels": [
+        {
+          "name": "Lê Thị Liên",
+          "id": 79
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-06",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "shopee_live+dkv"
+    },
+    {
+      "shopeeSessionId": 45020919,
+      "status": "assigned",
+      "note": "",
+      "endTime": "21:34",
+      "dkvSessionId": 1620,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-05_1938",
+      "startTime": "19:38",
+      "assignedModels": [
+        {
+          "name": "Lê Thị Liên",
+          "id": 79
+        }
+      ],
+      "slotLabel": "Ca tối",
+      "dkvMergeGroupId": null,
+      "durationMin": 117,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-05",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "shopee_live+dkv"
+    },
+    {
+      "shopeeSessionId": 45015514,
+      "status": "assigned",
+      "note": "",
+      "endTime": "19:31",
+      "dkvSessionId": 1621,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-05_1731",
+      "startTime": "17:31",
+      "assignedModels": [
+        {
+          "name": "Hồ Ngọc Hân",
+          "id": 78
+        }
+      ],
+      "slotLabel": "Ca chiều",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-05",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "shopee_live+dkv"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "19:29",
+      "dkvSessionId": 1606,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-12-05_1728",
+      "startTime": "17:28",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Quỳnh",
+          "id": 74
+        }
+      ],
+      "slotLabel": "Ca chiều",
+      "dkvMergeGroupId": null,
+      "durationMin": 121,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
+      "date": "2026-12-05",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": 45003194,
+      "status": "assigned",
+      "note": "",
+      "endTime": "14:41",
+      "dkvSessionId": 1622,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-05_1241",
+      "startTime": "12:41",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
+        }
+      ],
+      "slotLabel": "Ca trưa",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-05",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "shopee_live+dkv"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "12:38",
+      "dkvSessionId": 1607,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-12-05_1037",
+      "startTime": "10:37",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Cẩm Tú",
+          "id": 73
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 121,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
+      "date": "2026-12-05",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": 44997355,
+      "status": "assigned",
+      "note": "",
+      "endTime": "12:32",
+      "dkvSessionId": 1623,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-05_1032",
+      "startTime": "10:32",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-05",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "shopee_live+dkv"
+    },
+    {
+      "shopeeSessionId": 44988319,
+      "status": "assigned",
+      "note": "",
+      "endTime": "10:04",
+      "dkvSessionId": 1624,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-05_0804",
+      "startTime": "08:04",
+      "assignedModels": [
+        {
+          "name": "Lê Thị Liên",
+          "id": 79
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-05",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "shopee_live+dkv"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "21:48",
+      "dkvSessionId": 1608,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-12-04_1948",
+      "startTime": "19:48",
+      "assignedModels": [
+        {
+          "name": "Đặng Thuỳ Trang",
+          "id": 49
+        }
+      ],
+      "slotLabel": "Ca tối",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
+      "date": "2026-12-04",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "21:39",
+      "dkvSessionId": 1601,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-04_1939",
+      "startTime": "19:39",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
+        }
+      ],
+      "slotLabel": "Ca tối",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-04",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "19:30",
+      "dkvSessionId": 1602,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-04_1730",
+      "startTime": "17:30",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
+        }
+      ],
+      "slotLabel": "Ca chiều",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-04",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "14:43",
+      "dkvSessionId": 1593,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-04_1243",
+      "startTime": "12:43",
+      "assignedModels": [
+        {
+          "name": "Hồ Ngọc Hân",
+          "id": 78
+        }
+      ],
+      "slotLabel": "Ca trưa",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-04",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "12:41",
+      "dkvSessionId": 1611,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-12-04_1040",
+      "startTime": "10:40",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Cẩm Tú",
+          "id": 73
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 121,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
+      "date": "2026-12-04",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "12:27",
+      "dkvSessionId": 1594,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-04_1027",
+      "startTime": "10:27",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-04",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "09:58",
+      "dkvSessionId": 1595,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-04_0758",
+      "startTime": "07:58",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-04",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "21:37",
+      "dkvSessionId": 1596,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-03_1937",
+      "startTime": "19:37",
+      "assignedModels": [
+        {
+          "name": "Lê Thị Liên",
+          "id": 79
+        }
+      ],
+      "slotLabel": "Ca tối",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-03",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "19:29",
+      "dkvSessionId": 1591,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-12-03_1727",
+      "startTime": "17:27",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Quỳnh",
+          "id": 74
+        }
+      ],
+      "slotLabel": "Ca chiều",
+      "dkvMergeGroupId": null,
+      "durationMin": 122,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
+      "date": "2026-12-03",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "18:58",
+      "dkvSessionId": 1597,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-03_1658",
+      "startTime": "16:58",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
+        }
+      ],
+      "slotLabel": "Ca chiều",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-03",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "14:47",
+      "dkvSessionId": 1598,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-03_1247",
+      "startTime": "12:47",
+      "assignedModels": [
+        {
+          "name": "Hồ Ngọc Hân",
+          "id": 78
+        }
+      ],
+      "slotLabel": "Ca trưa",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-03",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "12:46",
+      "dkvSessionId": 1592,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-12-03_1046",
+      "startTime": "10:46",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Cẩm Tú",
+          "id": 73
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
+      "date": "2026-12-03",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "12:28",
+      "dkvSessionId": 1599,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-03_1027",
+      "startTime": "10:27",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 122,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-03",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "10:05",
+      "dkvSessionId": 1600,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-03_0805",
+      "startTime": "08:05",
+      "assignedModels": [
+        {
+          "name": "Lê Thị Liên",
+          "id": 79
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-03",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "23:59",
+      "dkvSessionId": 1585,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-02_2159",
+      "startTime": "21:59",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Minh Hằng",
+          "id": 93
+        }
+      ],
+      "slotLabel": "Ca tối",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-02",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "21:39",
+      "dkvSessionId": 1586,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-02_1939",
+      "startTime": "19:39",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
+        }
+      ],
+      "slotLabel": "Ca tối",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-02",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "19:39",
+      "dkvSessionId": 1587,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-02_1739",
+      "startTime": "17:39",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
+        }
+      ],
+      "slotLabel": "Ca chiều",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-02",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "14:58",
+      "dkvSessionId": 1588,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-02_1258",
+      "startTime": "12:58",
+      "assignedModels": [
+        {
+          "name": "Hồ Ngọc Hân",
+          "id": 78
+        }
+      ],
+      "slotLabel": "Ca trưa",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-02",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "12:23",
+      "dkvSessionId": 1589,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-02_1023",
+      "startTime": "10:23",
+      "assignedModels": [
+        {
+          "name": "Lê Thị Liên",
+          "id": 79
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-02",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "12:21",
+      "dkvSessionId": 1576,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-12-02_1020",
+      "startTime": "10:20",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Quỳnh",
+          "id": 74
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 121,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
+      "date": "2026-12-02",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "10:08",
+      "dkvSessionId": 1590,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-02_0807",
+      "startTime": "08:07",
+      "assignedModels": [
+        {
+          "name": "Lê Thị Liên",
+          "id": 79
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 121,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-02",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "23:55",
+      "dkvSessionId": 1569,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-01_2155",
+      "startTime": "21:55",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Minh Hằng",
+          "id": 93
+        }
+      ],
+      "slotLabel": "Ca tối",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-01",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "21:44",
+      "dkvSessionId": 1577,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-12-01_1944",
+      "startTime": "19:44",
+      "assignedModels": [
+        {
+          "name": "Đặng Thuỳ Trang",
+          "id": 49
+        }
+      ],
+      "slotLabel": "Ca tối",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
+      "date": "2026-12-01",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "21:34",
+      "dkvSessionId": 1570,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-01_1934",
+      "startTime": "19:34",
+      "assignedModels": [
+        {
+          "name": "Lê Thị Liên",
+          "id": 79
+        }
+      ],
+      "slotLabel": "Ca tối",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-01",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "19:19",
+      "dkvSessionId": 1571,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-01_1719",
+      "startTime": "17:19",
+      "assignedModels": [
+        {
+          "name": "Đàm Hải Yến",
+          "id": 77
+        }
+      ],
+      "slotLabel": "Ca chiều",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-01",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "17:02",
+      "dkvSessionId": 1558,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-01_1502",
+      "startTime": "15:02",
+      "assignedModels": [
+        {
+          "name": "Đàm Hải Yến",
+          "id": 77
+        }
+      ],
+      "slotLabel": "Ca chiều",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-01",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "14:40",
+      "dkvSessionId": 1559,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-01_1240",
+      "startTime": "12:40",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
+        }
+      ],
+      "slotLabel": "Ca trưa",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-01",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "12:20",
+      "dkvSessionId": 1560,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-01_1018",
+      "startTime": "10:18",
+      "assignedModels": [
+        {
+          "name": "Lê Thị Liên",
+          "id": 79
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 122,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-01",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "12:18",
+      "dkvSessionId": 1580,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-12-01_1013",
+      "startTime": "10:13",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Cẩm Tú",
+          "id": 73
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 125,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
+      "date": "2026-12-01",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "10:00",
+      "dkvSessionId": 1561,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-12-01_0800",
+      "startTime": "08:00",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-12-01",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "00:02",
+      "dkvSessionId": 1562,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-11-30_2202",
+      "startTime": "22:02",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Minh Hằng",
+          "id": 93
+        }
+      ],
+      "slotLabel": "Ca tối",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-11-30",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "23:54",
+      "dkvSessionId": 1581,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-11-30_2154",
+      "startTime": "21:54",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Cẩm Tú",
+          "id": 73
+        }
+      ],
+      "slotLabel": "Ca tối",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
       "title": "Phiên TikTok Live",
       "date": "2026-11-30",
-      "shiftKey": "tiktok_2026-11-30_1039",
       "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "10:39",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "21:46",
+      "dkvSessionId": 1582,
       "platform": "TikTok",
-      "source": "dkv_sync"
-    },
-    {
+      "shiftKey": "tiktok_2026-11-30_1941",
+      "startTime": "19:41",
       "assignedModels": [
         {
-          "name": "Lê Thị Liên",
-          "id": 79
+          "name": "Đặng Thuỳ Trang",
+          "id": 49
         }
       ],
-      "isLive": false,
-      "durationMin": 121,
-      "note": "",
+      "slotLabel": "Ca tối",
       "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1567,
-      "endTime": "12:21",
-      "shopeeSessionId": null,
-      "title": "Săn sale áo xinh ❤️",
+      "durationMin": 125,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
       "date": "2026-11-30",
-      "shiftKey": "shopee_2026-11-30_1021",
       "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "10:21",
-      "platform": "Shopee",
       "source": "dkv_sync"
     },
     {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "21:40",
+      "dkvSessionId": 1563,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-11-30_1940",
+      "startTime": "19:40",
       "assignedModels": [
         {
-          "name": "Lê Thị Liên",
-          "id": 79
+          "name": "Nguyễn Thị Ngọc Ánh",
+          "id": 81
         }
       ],
-      "isLive": false,
+      "slotLabel": "Ca tối",
+      "dkvMergeGroupId": null,
       "durationMin": 120,
-      "note": "",
-      "dkvMergeGroupId": null,
-      "status": "assigned",
-      "dkvSessionId": 1568,
-      "endTime": "10:05",
-      "shopeeSessionId": null,
+      "isLive": false,
       "title": "Săn sale áo xinh ❤️",
       "date": "2026-11-30",
-      "shiftKey": "shopee_2026-11-30_0805",
       "updatedAt": "2026-12-07T15:00:49+07:00",
-      "slotLabel": "Ca sáng",
-      "startTime": "08:05",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "19:38",
+      "dkvSessionId": 1564,
       "platform": "Shopee",
+      "shiftKey": "shopee_2026-11-30_1729",
+      "startTime": "17:29",
+      "assignedModels": [
+        {
+          "name": "Phạm Thu Trang",
+          "id": 83
+        }
+      ],
+      "slotLabel": "Ca chiều",
+      "dkvMergeGroupId": null,
+      "durationMin": 130,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-11-30",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "19:27",
+      "dkvSessionId": 1583,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-11-30_1725",
+      "startTime": "17:25",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Quỳnh",
+          "id": 74
+        }
+      ],
+      "slotLabel": "Ca chiều",
+      "dkvMergeGroupId": null,
+      "durationMin": 122,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
+      "date": "2026-11-30",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "17:28",
+      "dkvSessionId": 1565,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-11-30_1538",
+      "startTime": "15:38",
+      "assignedModels": [
+        {
+          "name": "Phạm Thu Trang",
+          "id": 83
+        }
+      ],
+      "slotLabel": "Ca chiều",
+      "dkvMergeGroupId": null,
+      "durationMin": 110,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-11-30",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "14:45",
+      "dkvSessionId": 1566,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-11-30_1245",
+      "startTime": "12:45",
+      "assignedModels": [
+        {
+          "name": "Hồ Ngọc Hân",
+          "id": 78
+        }
+      ],
+      "slotLabel": "Ca trưa",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-11-30",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "12:42",
+      "dkvSessionId": 1584,
+      "platform": "TikTok",
+      "shiftKey": "tiktok_2026-11-30_1039",
+      "startTime": "10:39",
+      "assignedModels": [
+        {
+          "name": "Nguyễn Thị Cẩm Tú",
+          "id": 73
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 123,
+      "isLive": false,
+      "title": "Phiên TikTok Live",
+      "date": "2026-11-30",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "12:21",
+      "dkvSessionId": 1567,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-11-30_1021",
+      "startTime": "10:21",
+      "assignedModels": [
+        {
+          "name": "Lê Thị Liên",
+          "id": 79
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 121,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-11-30",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
+      "source": "dkv_sync"
+    },
+    {
+      "shopeeSessionId": null,
+      "status": "assigned",
+      "note": "",
+      "endTime": "10:05",
+      "dkvSessionId": 1568,
+      "platform": "Shopee",
+      "shiftKey": "shopee_2026-11-30_0805",
+      "startTime": "08:05",
+      "assignedModels": [
+        {
+          "name": "Lê Thị Liên",
+          "id": 79
+        }
+      ],
+      "slotLabel": "Ca sáng",
+      "dkvMergeGroupId": null,
+      "durationMin": 120,
+      "isLive": false,
+      "title": "Săn sale áo xinh ❤️",
+      "date": "2026-11-30",
+      "updatedAt": "2026-12-07T15:00:49+07:00",
       "source": "dkv_sync"
     }
   ]

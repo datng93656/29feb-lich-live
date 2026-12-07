@@ -84,7 +84,7 @@
     state.theme = next;
     document.documentElement.setAttribute('data-theme', next);
     if (els.metaThemeColor) {
-      els.metaThemeColor.setAttribute('content', next === 'dark' ? '#070911' : '#f5f1f8');
+      els.metaThemeColor.setAttribute('content', next === 'dark' ? '#070b18' : '#eef2ff');
     }
     if (els.themeIcon && els.themeLabel) {
       els.themeIcon.textContent = next === 'dark' ? '🌙' : '☀️';
