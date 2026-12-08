@@ -334,7 +334,7 @@
           state.auditLog = Array.isArray(cloudData.auditLog) ? cloudData.auditLog : loadLocalAudit();
           state.updatedAt = cloudData.updatedAt || '';
           const hhmm = formatClock(state.updatedAt);
-          updateSyncBadge('live', `Trực tiếp · ${state.shifts.length} ca · ${hhmm || 'vừa xong'}`);
+          updateSyncBadge('live', `${state.shifts.length} ca · ${hhmm || 'vừa xong'}`);
           renderAll();
           if (!silent) showToast('Đã làm mới lịch ca Shopee.');
           return;
@@ -349,7 +349,7 @@
       state.auditLog = loadLocalAudit();
       state.updatedAt = staticData.updatedAt || '';
       const hhmm = formatClock(state.updatedAt);
-      updateSyncBadge('local', `Dự phòng · ${state.shifts.length} ca · ${hhmm || 'mới nhất'}`);
+      updateSyncBadge('local', `Dự phòng · ${state.shifts.length} ca`);
       renderAll();
       if (!silent) showToast('Đã tải danh sách ca Shopee.');
     } catch (err) {
@@ -721,7 +721,7 @@
         if (Array.isArray(data.shifts)) state.shifts = filterShopeeShifts(data.shifts);
         if (Array.isArray(data.auditLog)) state.auditLog = data.auditLog;
         state.updatedAt = data.updatedAt || '';
-        updateSyncBadge('live', `Trực tiếp · ${state.shifts.length} ca · ${formatClock(state.updatedAt) || 'vừa xong'}`);
+        updateSyncBadge('live', `${state.shifts.length} ca · ${formatClock(state.updatedAt) || 'vừa xong'}`);
         renderAll();
 
         if (options.isUndo) {
