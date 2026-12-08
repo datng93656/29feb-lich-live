@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" id="metaThemeColor" content="#eef2ff" />
+  <meta name="theme-color" id="metaThemeColor" content="#f6f4f1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <link rel="icon" type="image/png" href="logo-29feb.png" />
   <link rel="apple-touch-icon" href="logo-29feb.png" />
-  <title>29feb.closet · Lịch Điểm Danh Ca Live</title>
+  <title>29FEB · Lịch Live Shopee</title>
   <script>
     (() => {
       try {
@@ -23,160 +23,105 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261207v3" />
+  <link rel="stylesheet" href="styles.css?v=20261208v3" />
 </head>
 <body>
-  <!-- Inline SVG Optical Refraction Filter (Apple iOS 26 Liquid Glass) -->
-  <svg class="glass-svg-defs" aria-hidden="true" focusable="false">
-    <defs>
-      <filter id="liquid-glass-refract" color-interpolation-filters="sRGB" x="-8%" y="-8%" width="116%" height="116%">
-        <feTurbulence type="fractalNoise" baseFrequency="0.014 0.014" numOctaves="2" seed="7" result="noise" />
-        <feGaussianBlur in="noise" stdDeviation="2" result="smoothNoise" />
-        <feDisplacementMap in="SourceGraphic" in2="smoothNoise" scale="7" xChannelSelector="R" yChannelSelector="G" />
-      </filter>
-    </defs>
-  </svg>
+  <div class="studio-shell">
+    <header class="studio-topbar">
+      <div class="brand-cluster">
+        <div class="brand-logo-wrap">
+          <img src="logo-29feb.png" alt="29feb.closet" class="brand-logo-img" />
+        </div>
+        <div class="brand-copy">
+          <h1>29FEB · Lịch Live Shopee</h1>
+          <div class="sync-inline" role="status" aria-live="polite">
+            <span id="syncDot" class="sync-dot"></span>
+            <span id="syncText" class="sync-text">Đang tải lịch...</span>
+          </div>
+        </div>
+      </div>
 
-  <!-- Vivid Flowing iOS 26 Aurora & Silk Wallpaper behind all glass layers -->
-  <div class="aurora-bg" aria-hidden="true">
-    <span class="aurora-ribbon"></span>
-    <span class="aurora-orb orb-1"></span>
-    <span class="aurora-orb orb-2"></span>
-    <span class="aurora-orb orb-3"></span>
-    <span class="aurora-orb orb-4"></span>
-  </div>
+      <div class="topbar-actions">
+        <button id="btnHistory" class="tool-btn" type="button" title="Nhật ký chấm ca" aria-label="Xem nhật ký chấm ca">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <polyline points="12 7 12 12 15.5 14"></polyline>
+          </svg>
+          <span class="tool-label">Lịch sử</span>
+          <span id="historyCountBadge" class="tool-badge hidden">0</span>
+        </button>
 
-  <div class="app-shell">
-    <!-- Floating iOS Dynamic Island Live Sync Capsule -->
-    <div class="island-dock">
-      <div class="island-capsule glass-surface" role="status" aria-live="polite">
-        <span class="glass-rim" aria-hidden="true"></span>
-        <span id="syncDot" class="sync-dot"></span>
-        <span id="syncText" class="sync-text">Đang tải lịch ca trực tiếp...</span>
-        <button id="btnIslandRefresh" class="island-refresh-btn" type="button" title="Làm mới lịch ca" aria-label="Làm mới lịch ca">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <button id="btnRefresh" class="icon-tool-btn" type="button" title="Làm mới lịch ca" aria-label="Làm mới lịch ca">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polyline points="23 4 23 10 17 10"></polyline>
             <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
           </svg>
         </button>
+
+        <button id="btnThemeToggle" class="icon-tool-btn" type="button" title="Đổi giao diện Sáng / Tối" aria-label="Đổi giao diện Sáng hoặc Tối">
+          <span id="themeIconWrap" aria-hidden="true"></span>
+        </button>
+
+        <button id="btnSettings" class="icon-tool-btn hidden" type="button" title="Cài đặt đồng bộ" aria-label="Cài đặt đồng bộ">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
       </div>
-    </div>
-
-    <header class="topbar">
-      <div class="brand-row">
-        <div class="brand-logo-frame glass-surface">
-          <span class="glass-rim" aria-hidden="true"></span>
-          <img src="logo-29feb.png" alt="29feb.closet" class="brand-logo-img" />
-        </div>
-        <div class="brand-text">
-          <h1>Lịch Ca Live · 29feb.closet</h1>
-          <p class="subtitle">Chạm 1 lần nhận ca · Đổi hoặc hủy ca sai ngay tức thì</p>
-        </div>
-        <div class="header-actions">
-          <button id="btnThemeToggle" class="theme-pill-btn glass-surface" type="button" title="Chuyển giao diện Sáng / Tối" aria-label="Chuyển giao diện Sáng hoặc Tối">
-            <span class="glass-rim" aria-hidden="true"></span>
-            <span id="themeIcon" class="theme-icon" aria-hidden="true">☀️</span>
-            <span id="themeLabel" class="theme-label">Sáng</span>
-          </button>
-          <button id="btnSettings" class="icon-btn glass-surface hidden" type="button" title="Cài đặt đồng bộ" aria-label="Cài đặt đồng bộ">
-            <span class="glass-rim" aria-hidden="true"></span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="3"></circle>
-              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
-            </svg>
-          </button>
-        </div>
-      </div>
-
-      <section class="identity-card glass-surface glass-panel" aria-label="Chọn tên mẫu live">
-        <span class="glass-refract" aria-hidden="true"></span>
-        <span class="glass-sheen" aria-hidden="true"></span>
-        <span class="glass-rim" aria-hidden="true"></span>
-        <label class="identity-label" for="modelSelect">Tên của em</label>
-        <div class="identity-controls">
-          <div class="select-wrap">
-            <select id="modelSelect" class="model-select">
-              <option value="">-- Chọn tên trong danh sách 10 mẫu --</option>
-            </select>
-          </div>
-          <button id="btnRefresh" class="refresh-btn glass-surface" type="button">
-            <span class="glass-rim" aria-hidden="true"></span>
-            <span>Làm mới</span>
-          </button>
-        </div>
-        <div class="mistake-tip" role="note">
-          <span class="tip-badge" aria-hidden="true">💡</span>
-          <span>Điền nhầm ca? Chạm <strong>"Hủy nhầm tên"</strong> hoặc chọn tên đúng rồi bấm <strong>"Đổi người trực"</strong> là tự cập nhật ngay.</span>
-        </div>
-      </section>
-
-      <section class="stats-grid" aria-label="Tổng quan lịch ca">
-        <div class="stat-card stat-amber glass-surface">
-          <span class="glass-sheen" aria-hidden="true"></span>
-          <span class="glass-rim" aria-hidden="true"></span>
-          <span class="stat-num" id="statUnassigned">0</span>
-          <span class="stat-label">Chờ điền tên</span>
-        </div>
-        <div class="stat-card stat-emerald glass-surface">
-          <span class="glass-sheen" aria-hidden="true"></span>
-          <span class="glass-rim" aria-hidden="true"></span>
-          <span class="stat-num" id="statAssigned">0</span>
-          <span class="stat-label">Đã có chị nhận</span>
-        </div>
-        <div class="stat-card stat-rose glass-surface">
-          <span class="glass-sheen" aria-hidden="true"></span>
-          <span class="glass-rim" aria-hidden="true"></span>
-          <span class="stat-num" id="statMine">0</span>
-          <span class="stat-label">Ca của em</span>
-        </div>
-      </section>
-
-      <nav class="filter-bar" aria-label="Bộ lọc ca live">
-        <div class="segmented-glass glass-surface">
-          <span class="glass-rim" aria-hidden="true"></span>
-          <div class="chip-row" id="statusFilterRow">
-            <button class="chip active" data-filter="all" type="button">Tất cả</button>
-            <button class="chip" data-filter="unassigned" type="button">Chờ điền tên</button>
-            <button class="chip" data-filter="mine" type="button">Ca của em</button>
-            <button class="chip" data-filter="shopee" type="button">Shopee</button>
-            <button class="chip" data-filter="tiktok" type="button">TikTok</button>
-          </div>
-        </div>
-        <div class="date-filter-wrap glass-surface">
-          <span class="glass-rim" aria-hidden="true"></span>
-          <select id="dateFilter" class="date-select" aria-label="Lọc theo ngày">
-            <option value="upcoming">Từ hôm nay trở đi</option>
-          </select>
-        </div>
-      </nav>
     </header>
 
-    <main id="shiftContainer" class="shift-container" aria-live="polite">
-      <div class="empty-state glass-surface">
-        <span class="glass-rim" aria-hidden="true"></span>
-        <span>Đang tải danh sách ca live...</span>
+    <section id="hostBarCard" class="host-picker-card" aria-label="Chọn tên mẫu Shopee Live">
+      <div class="host-picker-head">
+        <span class="host-picker-label">Tên của em (chạm để chọn)</span>
+        <span id="selectedHostStatus" class="selected-host-hint">Chưa chọn tên</span>
       </div>
+      <div id="hostPillGrid" class="host-pill-grid" role="radiogroup" aria-label="Danh sách 6 mẫu Shopee Live"></div>
+    </section>
+
+    <nav class="control-strip" aria-label="Bộ lọc lịch ca Shopee">
+      <div class="seg-group" id="statusFilterRow">
+        <button class="seg-btn active" data-filter="all" type="button">Tất cả <span class="seg-count" id="cntAll">0</span></button>
+        <button class="seg-btn" data-filter="unassigned" type="button">Trống <span class="seg-count" id="cntOpen">0</span></button>
+        <button class="seg-btn" data-filter="mine" type="button">Của em <span class="seg-count" id="cntMine">0</span></button>
+      </div>
+      <div class="date-select-box">
+        <select id="dateFilter" class="date-select" aria-label="Chọn khoảng ngày">
+          <option value="recent">Hôm nay &amp; gần đây</option>
+        </select>
+      </div>
+    </nav>
+
+    <main id="shiftContainer" class="timeline-container" aria-live="polite">
+      <div class="empty-state">Đang tải lịch ca Shopee Live...</div>
     </main>
 
-    <footer class="app-footer">
-      <p>Lịch điểm danh nội bộ đội livestream 29feb.closet · Chỉ hiển thị khung giờ &amp; tên mẫu trực ca.</p>
+    <footer class="studio-footer">
+      <span>29feb.closet · Lịch Điểm Danh Ca Live Shopee (6 mẫu chính thức)</span>
     </footer>
   </div>
 
-  <!-- iOS 26 Liquid Glass Bottom-Sheet Modal -->
+  <!-- Overwrite Guard / Edit / Unclaim Bottom Sheet -->
   <div id="claimModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-sheet glass-surface">
-      <span class="glass-sheen" aria-hidden="true"></span>
-      <span class="glass-rim" aria-hidden="true"></span>
+    <div class="modal-sheet">
       <div class="sheet-grabber" aria-hidden="true"></div>
-      <h2 id="modalTitle">Xác nhận nhận ca</h2>
+      <h2 id="modalTitle">Cập nhật ca live</h2>
       <p id="modalDesc" class="modal-desc"></p>
 
-      <div id="coHostOptions" class="cohost-cards hidden" role="radiogroup" aria-label="Chọn hình thức cập nhật ca">
+      <div id="overwriteWarn" class="overwrite-warn hidden" role="alert">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+          <line x1="12" y1="9" x2="12" y2="13"></line>
+          <line x1="12" y1="17" x2="12.01" y2="17"></line>
+        </svg>
+        <span id="overwriteWarnText">Ca này đã có chị khác nhận. Vui lòng xác nhận trước khi thay đổi.</span>
+      </div>
+
+      <div id="coHostOptions" class="cohost-cards hidden" role="radiogroup" aria-label="Chọn cách cập nhật ca">
         <label class="tap-card is-selected" data-mode="replace">
           <input type="radio" name="claimMode" value="replace" checked />
           <div class="tap-card-body">
-            <span class="tap-card-title">🔄 Đổi sang tên em (sửa bấm nhầm)</span>
+            <span class="tap-card-title">Đổi sang tên em (sửa bấm nhầm)</span>
             <span id="replaceSubtext" class="tap-card-sub">Thay thế tên hiện tại bằng tên của em</span>
           </div>
           <span class="tap-card-check" aria-hidden="true">✓</span>
@@ -184,7 +129,7 @@
         <label class="tap-card" data-mode="cohost">
           <input type="radio" name="claimMode" value="cohost" />
           <div class="tap-card-body">
-            <span class="tap-card-title">👯‍♀️ Live đôi cùng nhau (giữ cả 2 chị)</span>
+            <span class="tap-card-title">Live đôi cùng nhau (giữ cả 2 chị)</span>
             <span id="cohostSubtext" class="tap-card-sub">Giữ chị đang nhận và thêm tên của em</span>
           </div>
           <span class="tap-card-check" aria-hidden="true">✓</span>
@@ -192,37 +137,61 @@
       </div>
 
       <div id="noteWrap" class="note-wrap">
-        <label class="field-label" for="claimNoteInput">Ghi chú ca trực (tùy chọn)</label>
-        <input id="claimNoteInput" class="text-input" type="text" maxlength="160" placeholder="Ví dụ: Đứng ca cùng Hân, vào sớm 10 phút..." />
+        <label class="field-label" for="claimNoteInput">Ghi chú ca live (tùy chọn)</label>
+        <input id="claimNoteInput" class="text-input" type="text" maxlength="160" placeholder="Ví dụ: Đổi ca giúp Hân, vào sớm 10 phút..." />
       </div>
 
       <div class="modal-actions">
-        <button id="btnModalCancel" class="btn-glass-secondary" type="button">Đóng</button>
-        <button id="btnModalConfirm" class="btn-glass-primary" type="button">Xác nhận nhận ca</button>
+        <button id="btnModalCancel" class="btn-secondary" type="button">Đóng</button>
+        <button id="btnModalConfirm" class="btn-primary" type="button">Xác nhận</button>
       </div>
     </div>
   </div>
 
-  <!-- Modal cài đặt liên kết Apps Script (admin=1) -->
-  <div id="settingsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
-    <div class="modal-sheet glass-surface">
-      <span class="glass-sheen" aria-hidden="true"></span>
-      <span class="glass-rim" aria-hidden="true"></span>
+  <!-- AuditLog Change History Drawer -->
+  <div id="historyModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="historyTitle">
+    <div class="modal-sheet history-sheet">
       <div class="sheet-grabber" aria-hidden="true"></div>
-      <h2 id="settingsTitle">Cài đặt đồng bộ thời gian thực</h2>
-      <p class="modal-desc">Dán liên kết Web App (/exec) từ Google Apps Script để cả 10 mẫu chấm ca trực tiếp chung 1 bảng.</p>
+      <div class="drawer-head">
+        <div>
+          <h2 id="historyTitle">Nhật ký chấm ca Shopee</h2>
+          <p class="drawer-sub">Theo dõi ai vừa nhận, đổi hoặc hủy ca gần nhất</p>
+        </div>
+        <button id="btnHistoryClose" class="icon-tool-btn" type="button" aria-label="Đóng nhật ký">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div id="historyList" class="history-list">
+        <div class="empty-state">Chưa có nhật ký thay đổi.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin GAS Settings Modal (?admin=1) -->
+  <div id="settingsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-sheet">
+      <div class="sheet-grabber" aria-hidden="true"></div>
+      <h2 id="settingsTitle">Cài đặt đồng bộ Shopee Live</h2>
+      <p class="modal-desc">Liên kết Web App (/exec) từ Google Apps Script để đồng bộ 6 mẫu Shopee Live theo thời gian thực.</p>
       <label class="field-label" for="gasUrlInput">Liên kết Google Apps Script (/exec)</label>
       <input id="gasUrlInput" class="text-input" type="url" placeholder="https://script.google.com/macros/s/.../exec" />
       <div class="modal-actions">
-        <button id="btnExportLocal" class="btn-glass-secondary" type="button">Tải JSON lịch</button>
-        <button id="btnSettingsClose" class="btn-glass-secondary" type="button">Đóng</button>
-        <button id="btnSettingsSave" class="btn-glass-primary" type="button">Lưu &amp; kết nối</button>
+        <button id="btnExportLocal" class="btn-secondary" type="button">Tải JSON</button>
+        <button id="btnSettingsClose" class="btn-secondary" type="button">Đóng</button>
+        <button id="btnSettingsSave" class="btn-primary" type="button">Lưu</button>
       </div>
     </div>
   </div>
 
-  <div id="toast" class="toast hidden" role="status"></div>
+  <!-- 5-Second Interactive Undo Toast -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite">
+    <span id="toastText" class="toast-text"></span>
+    <button id="btnToastUndo" class="toast-undo-btn hidden" type="button">Hoàn tác</button>
+  </div>
 
-  <script src="app.js?v=20261207v2"></script>
+  <script src="app.js?v=20261208v3"></script>
 </body>
 </html>
